@@ -1,0 +1,191 @@
+{
+ "quelle": "tools/nwu_make_data.py --teil familien",
+ "stand": "2026-11-30",
+ "ring_leiter": [
+  {
+   "vorzeichen": "gegen",
+   "formeln": 10,
+   "laeufe": 20000,
+   "e_form": false,
+   "d": 2,
+   "x_form": {
+    "mittel": 50.0,
+    "min": 50.0,
+    "max": 50.0
+   },
+   "x_je": {
+    "mittel": 23.60679774997586,
+    "min": 23.60679774997586,
+    "max": 23.60679774997586
+   },
+   "konflikt": {
+    "mittel": 23.60679774997586,
+    "min": 23.60679774997586,
+    "max": 23.60679774997586
+   },
+   "shearer": 20.71067811865475,
+   "neu": [
+    20.69265,
+    0.04178703874056326
+   ],
+   "lauf": [
+    16.3754,
+    0.03298330087948817
+   ],
+   "anteil_ueber_x_je": 0.2956,
+   "anteil_ueber_x_form": 0.0,
+   "groesster_lauf": 49
+  },
+  {
+   "vorzeichen": "halb",
+   "formeln": 10,
+   "laeufe": 20000,
+   "e_form": false,
+   "d": 2,
+   "x_form": {
+    "mittel": 50.0,
+    "min": 50.0,
+    "max": 50.0
+   },
+   "x_je": {
+    "mittel": 23.60679774997586,
+    "min": 23.60679774997586,
+    "max": 23.60679774997586
+   },
+   "konflikt": {
+    "mittel": 17.9004836073098,
+    "min": 17.79920721425636,
+    "max": 18.032865798819632
+   },
+   "shearer": 20.71067811865475,
+   "neu": [
+    15.8104,
+    0.03304772608834049
+   ],
+   "lauf": [
+    13.6157,
+    0.027687704959969098
+   ],
+   "anteil_ueber_x_je": 0.05985,
+   "anteil_ueber_x_form": 0.0,
+   "groesster_lauf": 44
+  },
+  {
+   "vorzeichen": "gleich",
+   "formeln": 10,
+   "laeufe": 20000,
+   "e_form": false,
+   "d": 2,
+   "x_form": {
+    "mittel": 50.0,
+    "min": 50.0,
+    "max": 50.0
+   },
+   "x_je": {
+    "mittel": 23.60679774997586,
+    "min": 23.60679774997586,
+    "max": 23.60679774997586
+   },
+   "konflikt": {
+    "mittel": 14.285714285714283,
+    "min": 14.285714285714285,
+    "max": 14.285714285714285
+   },
+   "shearer": 20.71067811865475,
+   "neu": [
+    12.41775,
+    0.02646368763443902
+   ],
+   "lauf": [
+    11.5222,
+    0.023545022327528597
+   ],
+   "anteil_ueber_x_je": 0.00375,
+   "anteil_ueber_x_form": 0.0,
+   "groesster_lauf": 30
+  }
+ ],
+ "k3": {
+  "formeln": 20,
+  "laeufe_je_formel": 2000,
+  "m": 20,
+  "n": 30,
+  "zusage": {
+   "e": 0,
+   "x": 0,
+   "x_je": 0,
+   "konflikt": 16,
+   "shearer": 20
+  },
+  "mittel": {
+   "mittel": 3.38955,
+   "min": 2.9375,
+   "max": 4.4185
+  },
+  "se_max": 0.06850200827398262,
+  "lauf": {
+   "mittel": 2.884675,
+   "min": 2.5895,
+   "max": 3.482
+  },
+  "konflikt": {
+   "mittel": 4.347182593378325,
+   "min": 3.6587726441488555,
+   "max": 5.55678441398338
+  },
+  "shearer": {
+   "mittel": 5.737120798326675,
+   "min": 5.194739639055429,
+   "max": 6.054027811551987
+  },
+  "kleinste_luft_in_se": 15.324379360231246,
+  "p_exakt_durch_naeherung": {
+   "mittel": 0.9733933756839903,
+   "min": 0.6543549124023471,
+   "max": 1.1988439650732745
+  },
+  "ohne_zufall": {
+   "zuordnung_moeglich": 20,
+   "formeln": 20,
+   "zugesagt_hoechstens": 2,
+   "durchgang_nummern_wahr": 20,
+   "durchgang_folgen_wahr": 100,
+   "durchgang_nummern_falsch": 20,
+   "durchgang_folgen_falsch": 100
+  }
+ },
+ "k5_naeherung": {
+  "formeln": 20,
+  "versuche_je_formel": 1000000,
+  "n": 200,
+  "m": 120,
+  "naeherung": 0.02215163882264423,
+  "verhaeltnis": {
+   "mittel": 1.0026933076073266,
+   "min": 0.948417413637307,
+   "max": 1.0602827261697096
+  },
+  "se_max": 0.006836706354919438
+ },
+ "gegenbeispiel": {
+  "m": 243,
+  "n": 973,
+  "d": 10,
+  "e_wert": 0.9344093785327967,
+  "schaetzer": 7.59375,
+  "zugesagt_hoechstens": 7,
+  "max_vorkommen": 3,
+  "baufolge_wahr": 1,
+  "rueckwaerts_wahr": 0,
+  "zufallsfolgen_mit_fehler_wahr": 0,
+  "baufolge_falsch": 1,
+  "rueckwaerts_falsch": 0,
+  "zufallsfolgen_mit_fehler_falsch": 0,
+  "zuordnung_loest": true,
+  "neuwuerfeln_geloest_von_2000": 2000,
+  "neuziehungen": [
+   8.2515,
+   0.06597954626444949
+  ]
+ }
+}

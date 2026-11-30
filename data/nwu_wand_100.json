@@ -1,0 +1,213 @@
+{
+ "quelle": "tools/nwu_make_data.py --teil wand --n 100",
+ "stand": "2026-11-30",
+ "n": 100,
+ "zellen": [
+  {
+   "n": 100,
+   "dichte": 2.0,
+   "m": 200,
+   "formeln": 20,
+   "budgets": [
+    10,
+    100,
+    1000
+   ],
+   "neu": [
+    20,
+    20,
+    20
+   ],
+   "lauf": [
+    20,
+    20,
+    20
+   ],
+   "median_je_klausel_neu": 0.4675,
+   "median_je_klausel_lauf": 0.3975,
+   "durchgang": {
+    "wahr": 7,
+    "falsch": 7
+   },
+   "bis_100_durchgaenge": {
+    "wahr": 20,
+    "falsch": 20
+   },
+   "verletzt_nach_einem_durchgang": 0.95
+  },
+  {
+   "n": 100,
+   "dichte": 2.4,
+   "m": 240,
+   "formeln": 20,
+   "budgets": [
+    10,
+    100,
+    1000
+   ],
+   "neu": [
+    20,
+    20,
+    20
+   ],
+   "lauf": [
+    20,
+    20,
+    20
+   ],
+   "median_je_klausel_neu": 0.9020833333333333,
+   "median_je_klausel_lauf": 0.625,
+   "durchgang": {
+    "wahr": 2,
+    "falsch": 3
+   },
+   "bis_100_durchgaenge": {
+    "wahr": 20,
+    "falsch": 20
+   },
+   "verletzt_nach_einem_durchgang": 2.1
+  },
+  {
+   "n": 100,
+   "dichte": 2.7,
+   "m": 270,
+   "formeln": 20,
+   "budgets": [
+    10,
+    100,
+    1000
+   ],
+   "neu": [
+    19,
+    20,
+    20
+   ],
+   "lauf": [
+    20,
+    20,
+    20
+   ],
+   "median_je_klausel_neu": 1.8185185185185184,
+   "median_je_klausel_lauf": 0.9185185185185185,
+   "durchgang": {
+    "wahr": 0,
+    "falsch": 1
+   },
+   "bis_100_durchgaenge": {
+    "wahr": 15,
+    "falsch": 14
+   },
+   "verletzt_nach_einem_durchgang": 3.0
+  },
+  {
+   "n": 100,
+   "dichte": 3.0,
+   "m": 300,
+   "formeln": 20,
+   "budgets": [
+    10,
+    100,
+    1000
+   ],
+   "neu": [
+    12,
+    19,
+    20
+   ],
+   "lauf": [
+    20,
+    20,
+    20
+   ],
+   "median_je_klausel_neu": 7.468333333333334,
+   "median_je_klausel_lauf": 1.855,
+   "durchgang": {
+    "wahr": 0,
+    "falsch": 0
+   },
+   "bis_100_durchgaenge": {
+    "wahr": 7,
+    "falsch": 6
+   },
+   "verletzt_nach_einem_durchgang": 3.85
+  },
+  {
+   "n": 100,
+   "dichte": 3.3,
+   "m": 330,
+   "formeln": 20,
+   "budgets": [
+    10,
+    100,
+    1000
+   ],
+   "neu": [
+    2,
+    8,
+    17
+   ],
+   "lauf": [
+    13,
+    19,
+    20
+   ],
+   "median_je_klausel_neu": 153.56666666666666,
+   "median_je_klausel_lauf": 3.8060606060606057,
+   "durchgang": {
+    "wahr": 0,
+    "falsch": 0
+   },
+   "bis_100_durchgaenge": {
+    "wahr": 1,
+    "falsch": 0
+   },
+   "verletzt_nach_einem_durchgang": 6.05
+  },
+  {
+   "n": 100,
+   "dichte": 3.6,
+   "m": 360,
+   "formeln": 20,
+   "budgets": [
+    10,
+    100,
+    1000
+   ],
+   "neu": [
+    0,
+    0,
+    7
+   ],
+   "lauf": [
+    5,
+    16,
+    19
+   ],
+   "median_je_klausel_neu": 248.04166666666666,
+   "median_je_klausel_lauf": 23.397222222222222,
+   "durchgang": {
+    "wahr": 0,
+    "falsch": 0
+   },
+   "bis_100_durchgaenge": {
+    "wahr": 0,
+    "falsch": 0
+   },
+   "verletzt_nach_einem_durchgang": 7.55
+  }
+ ],
+ "grenzen": {
+  "gemeinsam": {
+   "median": 0.165,
+   "max": 0.27,
+   "min": 0.09,
+   "offen": 0
+  },
+  "konflikt": {
+   "median": 0.31,
+   "max": 0.37,
+   "min": 0.15,
+   "offen": 0
+  }
+ }
+}
