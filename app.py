@@ -465,15 +465,7 @@ with st.expander("📐 Mathematische Formulierung"):
     # erklaerseite:lesehilfe:end
     st.markdown(
         r"""
-**Lesehilfe.** Gegeben sind Variablen, die unabhängig und fair gewürfelt werden, und Klauseln mit je $k$ verschiedenen Variablen. Gesucht ist eine Belegung, die jede Klausel erfüllt.
-
-| Symbol | Bedeutung |
-|---|---|
-| $n, m, k$ | Variablen, Klauseln, Variablen je Klausel |
-| $A$ | schlechtes Ereignis „Klausel verletzt“, $P(A) = p = 2^{-k}$ |
-| $\Gamma(A)$ | Nachbarn von $A$: andere Klauseln mit gemeinsamer Variable (Konfliktgraph: nur mit einem entgegengesetzten Literal) |
-| $d$ | größte Zahl von Nachbarn |
-| $x_A$ | Hilfszahl in $(0,1)$ je Ereignis |
+$A$ steht im Folgenden auch für das schlechte Ereignis „Klausel $A$ ist verletzt“, mit $P(A) = p = 2^{-k}$. Im **Konfliktgraphen** sind zwei Klauseln nur benachbart, wenn eine ein Literal und die andere dessen Gegenteil enthält.
 
 **Verfahren (Moser und Tardos, Algorithmus 1.1).** Alle Variablen würfeln. Solange ein $A$ eintritt: eines wählen (die Wahlregel ist beliebig) und seine $k$ Variablen neu würfeln.
 

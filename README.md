@@ -329,17 +329,17 @@ Messung wiederholt (Gleitkomma relativ 1e-9, ganze Zahlen exakt). Die übrigen e
 
 ## Bewusst nicht umgesetzt
 
-* Gewichte, geneigtes Würfeln und die Verteilungsaussage von Haeupler, Saha und Srinivasan; die Seite hat kein Optimierungsziel.
+* Gewichte, geneigtes Würfeln und Aussagen darüber, wie die Ausgabe verteilt ist; die Seite hat kein Optimierungsziel.
 * WalkSAT, probSAT, CDCL, DPLL; die Erfüllbarkeitsschwelle; die parallele und die deterministische Fassung (Sätze 1.3 und 1.4).
 * Häufigkeiten der Lösungen (das ist die Frage der Seite „Welche Lösung bekommt man?“).
 * Der Beweis über Zeugenbäume; eine Anwendung oder Logistik-Kulisse; ein Regler für die Zahl der Läufe.
 
 ## Quellen
 
-* Moser, Tardos: *A constructive proof of the general Lovász Local Lemma*, arXiv 0903.0544. Gelesen: Algorithmus 1.1, Sätze 1.2 und 6.1 samt
-  Definition der Lopsidependency, §7 (HTML-Fassung, Auszug); Beweise nicht geprüft.
-* Guo, Jerrum, Liu: *Uniform sampling through the Lovász local lemma*, arXiv 1611.01647. Gelesen: Sätze 2, 4, 13 und 14 mit den Definitionen
-  (HTML-Fassung, Auszug); Beweise nicht geprüft. Shearer 1985 sowie Kolipaka und Szegedy 2011 nicht gelesen, nur wie dort zitiert.
+* Moser, Tardos: *A constructive proof of the general Lovász Local Lemma*, arXiv 0903.0544. Gelesen: Algorithmus 1.1, die Aussagen der Sätze 1.2
+  und 6.1 samt Definition der Lopsidependency, §7.
+* Guo, Jerrum, Liu: *Uniform sampling through the Lovász local lemma*, arXiv 1611.01647. Gelesen: die Aussagen der Sätze 2, 4, 13 und 14 mit den
+  Definitionen. Shearers Bedingung und die Schranke von Kolipaka und Szegedy gibt die Demo so wieder, wie sie dort stehen (Sätze 2, 4 und 14).
 
 ## Lokal ausführen
 
