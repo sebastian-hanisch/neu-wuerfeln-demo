@@ -69,8 +69,7 @@ def test_keine_reiter_und_abschnitte_untereinander_in_dieser_reihenfolge():
     assert [s.value for s in at.subheader] == ["⚖️ Ginge es auch ohne Zufall?", "📏 Wie viel verspricht die Zusage?",
                                               "🧱 Jenseits der Bedingung", "🚧 Wo die Annahmen enden"]
     namen = [e.label for e in at.expander]
-    assert namen[0] == "So funktioniert Neu würfeln" and namen[-1] == "📐 Mathematische Formulierung"
-    assert "💬 In einfachen Worten" not in namen
+    assert namen[:2] == ["💬 In einfachen Worten", "So funktioniert Neu würfeln"] and namen[-1] == "📐 Mathematische Formulierung"
 
 
 def test_beim_start_ist_genau_das_standard_preset_hervorgehoben():

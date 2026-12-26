@@ -99,6 +99,19 @@ Weiter unten: die Abschnitte **⚖️ Ginge es auch ohne Zufall?**, **📏 Wie v
 """
 )
 
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/neu-wuerfeln-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Viele Ja-Nein-Entscheidungen sollen so fallen, dass alle Bedingungen zugleich gelten. Jede Bedingung sagt: Wenigstens eine dieser Forderungen ist erfüllt. Man würfelt zuerst alles und danach nur die Entscheidungen einer **verletzten** Bedingung neu, bis keine mehr verletzt ist. Hängt jede Bedingung nur mit wenigen anderen zusammen, gemessen daran, wie selten sie scheitert, dann gibt es eine Lösung, und die Zahl der Neuwürfe ist **im Mittel** begrenzt.
+
+Die Zusage gilt für den Durchschnitt, nicht für jeden einzelnen Lauf, und ohne diese Voraussetzung sagt der Satz nichts. Die Formeln hier sind ausgedacht. Auf den gemessenen Beispielen mit dieser Voraussetzung kommen auch einfachere Verfahren ans Ziel.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/neu-wuerfeln-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
+
 with st.expander("So funktioniert Neu würfeln", expanded=True):
     st.markdown(
         """
@@ -433,6 +446,23 @@ Ob eine Lösung gefunden wird, war hier die Frage. Welche, sagt die Zusage nicht
 st.markdown("---")
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/neu-wuerfeln-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben sind unabhängig und fair gewürfelte Variablen und Klauseln mit je $k$ verschiedenen Variablen. Gesucht ist eine Belegung, die jede Klausel erfüllt.
+
+| Symbol | Bedeutung |
+|---|---|
+| $n, m, k$ | Zahl der Variablen, der Klauseln, der Variablen je Klausel |
+| $p$ | Wahrscheinlichkeit, dass eine Klausel beim Würfeln verletzt ist, hier $p = 2^{-k}$ |
+| $\Gamma(A)$ | Nachbarn der Klausel $A$: andere Klauseln mit gemeinsamer Variable |
+| $d$ | größte Zahl von Nachbarn |
+| $x_A$ | Hilfszahl zwischen 0 und 1 je Klausel, aus der die Schranke entsteht |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/neu-wuerfeln-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown(
         r"""
 **Lesehilfe.** Gegeben sind Variablen, die unabhängig und fair gewürfelt werden, und Klauseln mit je $k$ verschiedenen Variablen. Gesucht ist eine Belegung, die jede Klausel erfüllt.
